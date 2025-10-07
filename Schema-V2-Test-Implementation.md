@@ -1,4 +1,4 @@
-```
+```python
 import falcon.asgi
 import uvicorn
 import pydantic
